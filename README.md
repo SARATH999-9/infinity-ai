@@ -1,6 +1,6 @@
 # INFINITY AI
 
-*An AI-powered web assistant for conversations, media creation, music
+*An AI-powered web assistant  for conversations, media creation, music
 discovery, and productivity.*
 
 Infinity AI is a web application built around a FastAPI backend and a
