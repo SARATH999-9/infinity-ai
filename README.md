@@ -50,7 +50,7 @@ limits, and an optional Pro subscription flow.
 -   Pro upgrade presentation and Razorpay checkout integration.
 -   Responsive black-and-gold application interface.
 -   FastAPI backend suitable for deployment on a hosting platform such
-    as Render.
+    as Render
 
 ## Features
 
