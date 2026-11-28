@@ -98,7 +98,7 @@ Image generation requires a supported provider and valid credentials.
 Available models, free allowances, output quality, and costs are
 controlled by the provider and current configuration.
 
-### 4. Video generation
+## 4. Video generation
 
 The application includes a configurable video-generation workflow
 intended to support:
