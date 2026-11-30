@@ -8,7 +8,7 @@ browser-based frontend. It brings AI chat and configurable media
 integrations into one interface, with account authentication, usage
 limits, and an optional Pro subscription flow.
 
-> **Documentation accuracy:** This README describes the project
+> **Documentation accuracy:**  This README describes the project
 > capabilities and configuration reported for this repository. Some
 > features depend on provider credentials, deployment environment
 > variables, account status, and plan limits. A feature being documented
