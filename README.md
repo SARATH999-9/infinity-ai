@@ -113,7 +113,7 @@ Possible integrations previously configured for this project include
 Gemini Veo, Magic Hour, and Pollinations. Each integration must be
 checked against the current code, API access, provider terms,
 credentials, and billing requirements. A provider name in configuration
-does not mean that the provider  currently available.
+does not mean that the provider is  currently available.
 
 ### 5. YouTube music and video search
 
