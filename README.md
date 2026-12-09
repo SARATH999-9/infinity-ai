@@ -18,7 +18,7 @@ limits, and an optional Pro subscription flow.
 
 ------------------------------------------------------------------------
 
-## Table of contents
+## Table of content
 
 1.  [Highlights](#highlights)
 2.  [Features](#features)
