@@ -6,7 +6,7 @@ discovery, and productivity.
 Infinity AI is a web application built around a FastAPI backend and a
 browser-based frontend. It brings AI chat and configurable media
 integrations into one interface, with account authentication, usage
-limits, and an optional Pro subscription flow.
+limits, and an optional Pro subscription flow
 
 > **Documentation accuracy:**  This README describes the project
 > capabilities and configuration reported for this repository. Some
