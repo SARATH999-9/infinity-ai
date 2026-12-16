@@ -64,7 +64,7 @@ The chat experience is designed to support:
 -   Multiple AI provider configurations.
 -   Conversation history and saved conversations.
 -   Deep Thinking mode where enabled by the application configuration
-    and provider.
+    and provider
 -   User-specific chat access when authentication is enabled.
 
 The actual model, provider availability, response limits, and
