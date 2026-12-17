@@ -48,7 +48,7 @@ limits, and an optional Pro subscription flow
 -   YouTube song search and embedded-player workflow.
 -   Daily usage limits for Free and Pro plans.
 -   Pro upgrade presentation and Razorpay checkout integration.
--   Responsive black-and-gold application interface.
+-   Responsive black-and-gold application interface
 -   FastAPI backend suitable for deployment on a hosting platform such
     as Render
 
@@ -68,7 +68,7 @@ The chat experience is designed to support:
 -   User-specific chat access when authentication is enabled.
 
 The actual model, provider availability, response limits, and
-capabilities depend on the server configuration.
+capabilities depend on the server configuration
 
 ### 2. Accounts and authentication
 
