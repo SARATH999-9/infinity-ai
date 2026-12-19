@@ -41,7 +41,7 @@ limits, and an optional Pro subscription flow
 
 -   AI chat with streaming responses, subject to the configured AI
     provider.
--   Account registration and sign-in options.
+-   Account registration and sign-in options
 -   Conversation history and saved conversations.
 -   Image and file input for supported AI workflows.
 -   Configurable image and video generation integrations.
