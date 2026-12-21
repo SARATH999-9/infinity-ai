@@ -45,7 +45,7 @@ limits, and an optional Pro subscription flow
 -   Conversation history and saved conversations
 -   Image and file input for supported AI workflows.
 -   Configurable image and video generation integrations.
--   YouTube song search and embedded-player workflow.
+-   YouTube song search and embedded-player workflow
 -   Daily usage limits for Free and Pro plans.
 -   Pro upgrade presentation and Razorpay checkout integration.
 -   Responsive black-and-gold application interface
