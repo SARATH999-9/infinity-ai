@@ -58,7 +58,7 @@ limits, and an optional Pro subscription flow
 
 The chat experience is designed to support:
 
--   Natural-language questions and answers.
+-   Natural-language questions and answers
 -   Streaming responses where supported by the selected provider.
 -   General-purpose assistance, explanations, and content generation.
 -   Multiple AI provider configurations.
