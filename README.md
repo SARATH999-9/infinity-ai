@@ -62,7 +62,7 @@ The chat experience is designed to support:
 -   Streaming responses where supported by the selected provider.
 -   General-purpose assistance, explanations, and content generation.
 -   Multiple AI provider configurations.
--   Conversation history and saved conversations.
+-   Conversation history and saved conversations
 -   Deep Thinking mode where enabled by the application configuration
     and provider
 -   User-specific chat access when authentication is enabled.
